@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "document_name": "臺北市住宅及都市更新中心公告(稿)_用印",
+    "document_type": "announcement",
+    "version": "東明社宅",
+    "language": "zh-Hant",
+    "pdf_filename": "臺北市住宅及都市更新中心公告(稿)_用印.pdf",
+    "json_filename": "臺北市住宅及都市更新中心公告(稿)_用印.json",
+    "page_count": 2,
+    "pdf_sha256": "4def7a09535f0ea4714ad592cbffda4e243c3eba142d34dceb304014d3766b51",
+    "pdf_encrypted": false,
+    "parser": {
+      "name": "anydoc",
+      "distribution": "firecrawl-anydoc",
+      "version": "0.1.9",
+      "binding": "Python",
+      "repository": "https://github.com/dwhao84/anydoc.git",
+      "repository_commit": "e754e1d33a1a540ebc9226e36f11d3f401852c9e"
+    }
+  },
+  "source": {
+    "official_pdf_url": "https://rent.thurc.org.taipei/documents/dongming/%E8%87%BA%E5%8C%97%E5%B8%82%E4%BD%8F%E5%AE%85%E5%8F%8A%E9%83%BD%E5%B8%82%E6%9B%B4%E6%96%B0%E4%B8%AD%E5%BF%83%E5%85%AC%E5%91%8A%28%E7%A8%BF%29_%E7%94%A8%E5%8D%B0.pdf",
+    "publisher": "臺北市住宅及都市更新中心",
+    "website_owner": "臺北市政府都市發展局",
+    "attribution": "資料來源：臺北市住宅及都市更新中心，臺北市住宅及都市更新中心公告(稿)_用印。",
+    "rights_note": "本資料僅記錄官方來源，不另行宣告授權；使用條件請依官方網站為準。"
+  },
+  "sections": [
+    {
+      "id": "document",
+      "title": "臺北市住宅及都市更新中心公告(稿)_用印",
+      "page_start": 1,
+      "page_end": 2,
+      "source_pages": [
+        1,
+        2
+      ],
+      "content_pages": [
+        {
+          "page": 1,
+          "text": ""
+        },
+        {
+          "page": 2,
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "structured_data": {
+    "document_type": "announcement",
+    "entities": {
+      "dates": [],
+      "times": [],
+      "amounts_twd": [],
+      "percentages": [],
+      "phone_numbers": []
+    },
+    "tables": [],
+    "requires_ocr": true,
+    "ocr_note": "本 PDF 無文字層（掃描影像），未進行 OCR，故未擷取內文；如需內文請對照官方 PDF 或另行 OCR。"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "text": "",
+      "tables": [],
+      "image_count": 1,
+      "has_text": false,
+      "is_blank": false,
+      "image_note": "本頁包含圖像內容；未臆測無文字層的圖像細節。"
+    },
+    {
+      "page": 2,
+      "text": "",
+      "tables": [],
+      "image_count": 1,
+      "has_text": false,
+      "is_blank": false,
+      "image_note": "本頁包含圖像內容；未臆測無文字層的圖像細節。"
+    }
+  ]
+}
